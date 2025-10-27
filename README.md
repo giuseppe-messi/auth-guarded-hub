@@ -26,12 +26,6 @@ Unlike mocked demos, this project runs against a **live API** with **real persis
 
 **Checkout the live demo**: [Auth-Guarded Hub](https://auth-guarded-hub.netlify.app/)
 
-## 📁 Project Location
-
-This app lives in the [`apps/auth-guarded-hub/`](https://github.com/giuseppe-messi/react-lab-mono/tree/main/apps/auth-guarded-hub) directory of the [`react-lab-mono`](https://github.com/giuseppe-messi/react-lab-mono) monorepo.
-
----
-
 ## 🛠️ Dev Documentation
 
 ### API guide/reference:
